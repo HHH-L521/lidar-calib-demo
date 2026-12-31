@@ -1,5 +1,7 @@
 # Manual Calib · 相机与激光雷达联合标定
 
+[打开在线演示](https://hhh-l521.github.io/lidar-calib-demo/) · **[交付文档与验收指南](DELIVERY.md)**
+
 打开在线演示后，拖动黄线对比点云投影，或点击「自动演示」观看 82 秒讲解。
 
 - **自动标定**　回放 CMRNext 对 KITTI 样例的推理结果。
@@ -9,4 +11,4 @@
 
 演示数据仅用于说明工作流程。模型匹配的残差不代表绝对标定精度。
 
-[打开交互演示](https://hhh-l521.github.io/lidar-calib-demo/)
+公开仓库包含网页、样例和文档。Windows 桌面端与模型权重单独交付。
